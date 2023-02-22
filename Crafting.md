@@ -38,5 +38,7 @@ Dead end
 ![Double coloring steam locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/double_coloring_steam_locomotive.png?raw=true)
 ![Single coloring electric locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/single_coloring_electric_locomotive.png?raw=true)
 ![Single coloring steam locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/single_coloring_steam_locomotive.png?raw=true)
+![Backward coloring electric locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/electric_locomotive_backward.png?raw=true)
+![Backward coloring steam locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/steam_locomotive_backward.png?raw=true)
 
 
