@@ -1,5 +1,9 @@
 # Crafting
 
+Crowbar
+
+![Crowbar](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/crowbar.png?raw=true)
+
 ## Minecarts
 
 Crafting minecart
@@ -27,3 +31,12 @@ Crossed rail
 Dead end
 
 ![Dead end](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/dead_end.png?raw=true)
+
+## Coloring
+
+![Double coloring electric locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/double_coloring_electric_locomotive.png?raw=true)
+![Double coloring steam locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/double_coloring_steam_locomotive.png?raw=true)
+![Single coloring electric locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/single_coloring_electric_locomotive.png?raw=true)
+![Single coloring steam locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/single_coloring_steam_locomotive.png?raw=true)
+
+
