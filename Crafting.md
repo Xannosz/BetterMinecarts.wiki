@@ -34,10 +34,15 @@ Dead end
 
 ## Coloring
 
+You can colorized the basic locomotives. It is not visible on item, but you can read it in the item descriptions.
+
 ![Double coloring electric locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/double_coloring_electric_locomotive.png?raw=true)
 ![Double coloring steam locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/double_coloring_steam_locomotive.png?raw=true)
 ![Single coloring electric locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/single_coloring_electric_locomotive.png?raw=true)
 ![Single coloring steam locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/single_coloring_steam_locomotive.png?raw=true)
+
+You can not recolorize a locomotive, but you can recraft to the basic again.
+
 ![Backward coloring electric locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/electric_locomotive_backward.png?raw=true)
 ![Backward coloring steam locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/steam_locomotive_backward.png?raw=true)
 
