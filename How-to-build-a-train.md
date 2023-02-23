@@ -1,1 +1,28 @@
-Train
+The crowbar has three different mode, you can switch between modes, when you click a normal block with it.
+
+## Connection mode
+
+In connection mode you can link two or more minecart to eachother. Each train has a head and a tail, only the head can move, the others just follow the head. If you want to use a locomotive, it must be the head of the train.
+
+### How to connect two minecart to eachother?
+
+- Set your crowbar to connection mode.
+- Click to the first cart (Don't use shift)
+- Click to the second cart (Don't use shift)
+
+Now the two cart linked together, you can see there is two red dot on the chain betwin the carts. This two red dot always closer to the tail and far from the head.
+
+### How to connect more minecart to eachother?
+
+Shorty, connect two cart to eachother like before, and repeat it. But in this method you click every minecart twice. It's not neccesary, you can connect the whole train one by one:
+
+- Set your crowbar to connection mode.
+- Click to the first cart (Don't use shift)
+- Click to the second cart (Don't use shift)
+- Click to the third cart (Don't use shift)
+...
+- Click to the last cart (Don't use shift)
+
+Now the whole train linked to eachother.
+
+### How to connect two ore more train to eachother?
