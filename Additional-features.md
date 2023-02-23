@@ -1,20 +1,20 @@
-# Automatic whistle
+## Automatic whistle
 
 When your engine run over an active activator rail or over a normal rail above a redstone block, it will whistle automatically
 
-# Interact with hoppers
+## Interact with hoppers
 
 The steam locomotive can interact with hoppers, the hopper can remove the empty buckets from the locomotive and just the empty buckets.
 The hopper can put water buckets and fuel to the locomotive.
 
-# Collusion with mobs/players
+## Collusion with mobs/players
 
 When a train collide with a living entity, it hurt the mob or player and kick it back. The damage depends on your speed.
 
-# Get off the track
+## Get off the track
 
 When you get off the track with your train it doesn't stop immediatly like in the vanilla minecraft, but it slide away. The distance depends on your speed.
 
-# Fall damage
+## Fall damage
 
 When an engine fall off it can explode. If its fall less than 3 block, it doesn't injure, but if its fall more than 3 block, but less than 6, it explode a little bit smaller than a creeper, and if its fall more than 6 block it explode a little bit bigger than a charged creeper.
