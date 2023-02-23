@@ -20,6 +20,4 @@
 
 # Others
 
-[Troubleshooting](Troubleshooting)
-
 [FAQ](FAQ)
