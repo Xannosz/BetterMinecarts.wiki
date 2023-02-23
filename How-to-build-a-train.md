@@ -1,4 +1,4 @@
-The crowbar has three different mode, you can switch between modes, when you click a normal block with it.
+The crowbar has three different mode, you can switch between modes, when you click on a normal block with it.
 
 ## Connection mode
 
