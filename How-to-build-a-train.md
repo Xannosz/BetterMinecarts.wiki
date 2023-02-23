@@ -20,9 +20,14 @@ Shorty, connect two cart to eachother like before, and repeat it. But in this me
 - Click to the first cart (Don't use shift)
 - Click to the second cart (Don't use shift)
 - Click to the third cart (Don't use shift)
-...
+- ...
 - Click to the last cart (Don't use shift)
 
 Now the whole train linked to eachother.
 
 ### How to connect two ore more train to eachother?
+
+You can easily connect your first train tail to your second train head like before. If you want to connect tail to tail or head to head check the thirt mode on this page.
+
+### How to start a new train after I finished my first?
+
