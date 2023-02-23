@@ -31,3 +31,12 @@ You can easily connect your first train tail to your second train head like befo
 
 ### How to start a new train after I finished my first?
 
+The crowbar save the entity id of the last clicked minecart. If you want to start an other train and not connect to the cart that you select before, you can delete the first selected id when you click on a normal block with it.
+
+## Disconnect mode
+
+You can disconnet two cart, when you select the first cart, after the second cart in disconnect. The first cart must be that, what is near to the head of the train.
+
+## Revert mode
+
+You can change the tail to head and head to tail, just select one cart in your train and after select any other cart from your train. Your train connection order reverted, but it doesn't change the positions of the carts.
