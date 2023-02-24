@@ -9,3 +9,7 @@ No, the good old Railcraft inspired this mod, but I don't use any thing from Rai
 **Can I use multiple locomotive in one train?**
 
 You can, but it is pointless, the mod doesn't calculate with mass, so three engine as fast as one.
+
+**Why can not craft any color to any color?**
+
+It's indicate 2*256*255 recipes. Minecraft can not handle they.
