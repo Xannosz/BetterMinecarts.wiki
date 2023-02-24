@@ -21,3 +21,7 @@ No, a water bottle not enought for an engine.
 **The electric locomotive use power rails, why I should use it instead of a normal minecart?**
 
 First you can controll it, stop where you want, when you want. Second it is faster. Third it needs less power rails than the vanilla minecart, and last it is so cute.
+
+**Steam locomotive can interact with pipes?**
+
+If your item pipes can interact with the chest minecart, they can interact with steam locomotive. Fluid pipes doesn't works, because steam and water stored just as numbers inside the entity.
