@@ -13,3 +13,5 @@
 **whistleUseSteamOnSteamLocomotive**: Should steam whistle use steam? default: _true_
 
 **locomotiveExplodeAfterFallDamage**: Should Locomotives explode after fall damage? default _true_
+
+You can configure the key controll from the vanilla menu.
