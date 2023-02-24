@@ -9,7 +9,7 @@ The hopper can put water buckets and fuel to the locomotive.
 
 ### Collusion with mobs/players
 
-When a train collide with a living entity, it hurt the mob or player and kick it back. The damage depends on your speed.
+When a train collide with a living entity, it hurt the mob or player and kick it back. The [damage](Configuration) depends on your speed.
 
 ### Get off the track
 
@@ -21,8 +21,8 @@ When an engine fall off it can explode. If its fall less than 3 block, it doesn'
 
 ### Chunk loading
 
-Locomotives can load the chunk when they running, and can operate without any player. Stopped or idle locomotives can not load the chunk. You can disable this from configuration file.
+Locomotives can load the chunk when they running, and can operate without any player. Stopped or idle locomotives can not load the chunk. You can disable this from [configuration](Configuration) file.
 
 ### Mobs can interact with whistle
 
-The mobs panicing after you use a whistle or a bell near to their location.
+The mobs panicing after you use a whistle or a bell [near](Configuration) to their location.
