@@ -12,4 +12,4 @@ You can, but it is pointless, the mod doesn't calculate with mass, so three engi
 
 **Why can not craft any color to any color?**
 
-It's indicate 2*256*255 recipes. Minecraft can not handle they.
+It's indicate 2 * 256 * 255 recipes. Minecraft can not handle they.
