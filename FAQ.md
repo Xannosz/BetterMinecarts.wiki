@@ -13,3 +13,11 @@ You can, but it is pointless, the mod doesn't calculate with mass, so three engi
 **Why can not craft any color to any color?**
 
 It's indicate 2 * 256 * 255 recipes. Minecraft can not handle they.
+
+**Can I use water bottle instead of water bucket?**
+
+No, a water bottle not enought for an engine.
+
+**The electric locomotive use power rails, why I should use it instead of a normal minecart?**
+
+First you can controll it, stop where you want, when you want. Second it is faster. Third it needs less power rails than the vanilla minecart, and last it is so cute.
