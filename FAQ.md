@@ -1,3 +1,11 @@
-**Has it a fabric version?** This mod started as a forge port of the [Minecart Tweaks](https://github.com/CammiePone/Cammies-Minecart-Tweaks) fabric mod. So it is a forge version of an other mod with "some" additional features. I think it is realy hard to port everything back to fabric. If you think it's quiet easy, it's opensource so you can.
+**Has it a fabric version?**
 
-**It is similar to Rail Craft, 
+This mod started as a forge port of the [Minecart Tweaks](https://github.com/CammiePone/Cammies-Minecart-Tweaks) fabric mod. So it is a forge version of an other mod with "some" additional features. I think it is realy hard to port everything back to fabric. If you think it's quiet easy, it's opensource so you can do it.
+
+**It looks like Railcraft, is it cam from Railcraft?**
+
+No, the good old Railcraft inspired this mod, but I don't use any thing from Railcraft source.
+
+**Can I use multiple locomotive in one train?**
+
+You can, but it is pointless, the mod doesn't calculate with mass, so three engine as fast as one.
