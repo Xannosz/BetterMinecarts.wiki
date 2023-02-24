@@ -34,6 +34,8 @@ Dead end
 
 ## Coloring
 
+The basic colors are yellow and brown for the electric locomotives or light gray and gray for the steam locomotives.
+
 You can colorized the basic locomotives. It is not visible on item, but you can read it in the item descriptions.
 
 ![Double coloring electric locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/double_coloring_electric_locomotive.png?raw=true)
