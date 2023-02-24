@@ -27,7 +27,7 @@ Now the whole train linked to eachother.
 
 ### How to connect two ore more train to eachother?
 
-You can easily connect your first train tail to your second train head like before. If you want to connect tail to tail or head to head check the thirt mode on this page.
+You can easily connect your first train tail to your second train head like before. If you want to connect tail to tail or head to head check the [thirt](How-to-build-a-train#revert-mode) mode on this page.
 
 ### How to start a new train after I finished my first?
 
