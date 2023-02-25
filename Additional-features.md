@@ -2,6 +2,8 @@
 
 When your engine run over an active activator rail or over a normal rail above a redstone block, it will whistle automatically
 
+![Automatic whistle](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/automatic_whistle.png?raw=true)
+
 ### Interact with hoppers
 
 The steam locomotive can interact with hoppers, the hopper can remove the empty buckets from the locomotive and just the empty buckets.
