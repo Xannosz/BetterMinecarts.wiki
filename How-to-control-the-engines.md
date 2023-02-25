@@ -10,13 +10,13 @@ All engine has a stop ![Stop](https://github.com/Xannosz/BetterMinecarts/blob/ma
 
 - **Lamp**, ![Lamp](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/lamp.png?raw=true) you can turn on/off the lamp on the engine
 - **Whistle**, ![Whistle](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/whistle.png?raw=true) you can use the whistle or the bell on your engine
-- **Redstone signal**, ![Redstone signal](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/redstone_signal.png?raw=true) you can turn on/off the redstone signal sending, when your engine move trough a [signal track](How-to-build-a-railway-system#how-to-build-an-automatic-railway-switch) it activates it and can send a redstone signal, the signal button turn off automatically after you move trough the signal rail, but the rail send the redstone signal when your train moving through that. 
+- **Redstone signal**, ![Redstone signal](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/redstone_signal.png?raw=true) you can turn on/off the redstone signal sending, when your engine move through a [signal track](How-to-build-a-railway-system#how-to-build-an-automatic-railway-switch) it activates it and can send a redstone signal, the signal button turn off automatically after you move through the signal rail, but the rail send the redstone signal when your train moving through that. 
 
 ## Electric locomotive
 
 ![Electric GUI](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/electric_gui.png?raw=true)
 
-The electric locomotive works with power, it can contains enough power for twenty rails on any speed. It has a powerbar, so you can see how many rail left. You can refill it with a redstone powered power rail. It spawns with empty energy storage.
+The electric locomotive works with power, it can contain enough power for twenty rails on any speed. It has a powerbar, so you can see how many rail left. You can refill it with a redstone powered power rail. It spawns with empty energy storage.
 
 ## Steam locomotive
 
