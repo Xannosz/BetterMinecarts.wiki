@@ -12,7 +12,7 @@
 
 [How to build a railway system](How-to-build-a-railway-system)
 
-# Additionals
+# Additional
 
 [Additional features](Additional-features)
 
