@@ -1,6 +1,6 @@
 Welcome to the BetterMinecarts wiki!
 
-![Icon](https://github.com/Xannosz/BetterMinecarts/blob/main/src/main/resources/icon.png?raw=true)
+![Home Picture](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/home_picture.png?raw=true)
 
 Simple minecart mod, with cute locomotives and without a fancy new rail system.
 You can use a steam whistle on the steam locomotive or bell on the electric locomotive,
