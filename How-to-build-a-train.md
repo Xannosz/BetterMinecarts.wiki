@@ -12,8 +12,8 @@ In connection mode you can link two or more minecart to eachother. Each train ha
 
 Now the two cart linked together, you can see there is two red dot on the chain betwin the carts. This two red dot always closer to the tail and far from the head.
 
-![Two locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/red_dot_1.png?raw=true)
-![Three locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/red_dot_2.png?raw=true)
+![Two locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/red_dot_1.png?raw=true;width=40%)
+![Three locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/red_dot_2.png?raw=true;width=40%)
 
 ### How to connect more minecart to eachother?
 
