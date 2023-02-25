@@ -14,4 +14,4 @@
 
 **locomotiveExplodeAfterFallDamage**: Should Locomotives explode after fall damage? default _true_
 
-You can configure the key controll from the [vanilla menu](How-to-control-the-engines#keyboard-controll).
+You can configure the key control from the [vanilla menu](How-to-control-the-engines#keyboard-control).
