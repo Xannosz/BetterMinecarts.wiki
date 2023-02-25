@@ -28,3 +28,7 @@ Locomotives can load the chunk when they are running, and can operate without an
 ### Mobs can interact with whistle
 
 The mobs panicking after you use a whistle or a bell [near](Configuration) to their location.
+
+### Locomotive names
+
+You can name your locomotive with an anvil, and you can see the name over the locomotive entity.
