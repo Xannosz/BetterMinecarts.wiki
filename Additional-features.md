@@ -15,16 +15,16 @@ When a train collide with a living entity, it hurt the mob or player and kick it
 
 ### Get off the track
 
-When you get off the track with your train it doesn't stop immediatly like in the vanilla minecraft, but it slide away. The distance depends on your speed.
+When you get off the track with your train it doesn't stop immediately like in the vanilla minecraft, but it slides away. The distance depends on your speed.
 
 ### Fall damage
 
-When an engine fall off it can explode. If its fall less than 3 block, it doesn't injure, but if its fall more than 3 block, but less than 6, it explode a little bit smaller than a creeper, and if its fall more than 6 block it explode a little bit bigger than a charged creeper.
+When an engine fall off it can explode. If its fall less than 3 block, it doesn't injure, but if its fall more than 3 block, but less than 6, it explodes a little smaller than a creeper, and if its fall more than 6 block it explodes a little bigger than a charged creeper.
 
 ### Chunk loading
 
-Locomotives can load the chunk when they running, and can operate without any player. Stopped or idle locomotives can not load the chunk. You can disable this from [configuration](Configuration) file.
+Locomotives can load the chunk when they are running, and can operate without any player. Stopped or idle locomotives can not load the chunk. You can disable this from [configuration](Configuration) file.
 
 ### Mobs can interact with whistle
 
-The mobs panicing after you use a whistle or a bell [near](Configuration) to their location.
+The mobs panicking after you use a whistle or a bell [near](Configuration) to their location.
