@@ -32,3 +32,5 @@ The mobs panicking after you use a whistle or a bell [near](Configuration) to th
 ### Locomotive names
 
 You can name your locomotive with an anvil, and you can see the name over the locomotive entity.
+
+![Named minecart](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/named_locomotive.png?raw=true)
