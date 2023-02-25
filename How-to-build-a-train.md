@@ -42,12 +42,12 @@ The crowbar save the entity id of the last clicked minecart. If you want to star
 
 You can disconnet two cart, when you select the first cart, after the second cart in disconnect. The first cart must be that, what is near to the head of the train.
 
-![Before disconnect](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/before_disconnect.png?raw=true)
-![After disconnect](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/after_disconnect.png?raw=true)
+<img src="https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/before_disconnect.png"  width=40%>
+<img src="https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/after_disconnect.png"  width=40%>
 
 ## Revert mode
 
 You can change the tail to head and head to tail, just select one cart in your train and after select any other cart from your train. Your train connection order reverted, but it doesn't change the positions of the carts.
 
-![Before revert](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/before_revert.png?raw=true)
-![After revert](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/after_revert.png?raw=true)
+<img src="https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/before_revert.png"  width=40%>
+<img src="https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/after_revert.png"  width=40%>
