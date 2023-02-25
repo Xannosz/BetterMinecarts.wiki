@@ -12,6 +12,9 @@ In connection mode you can link two or more minecart to eachother. Each train ha
 
 Now the two cart linked together, you can see there is two red dot on the chain betwin the carts. This two red dot always closer to the tail and far from the head.
 
+![Two locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/red_dot_1.png?raw=true)
+![Three locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/red_dot_2.png?raw=true)
+
 ### How to connect more minecart to eachother?
 
 Shorty, connect two cart to eachother like before, and repeat it. But in this method you click every minecart twice. It's not neccesary, you can connect the whole train one by one:
@@ -33,10 +36,18 @@ You can easily connect your first train tail to your second train head like befo
 
 The crowbar save the entity id of the last clicked minecart. If you want to start an other train and not connect to the cart that you select before, you can delete the first selected id when you click on a normal block with it.
 
+![Crowbar](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/crowbar_hoover.png?raw=true)
+
 ## Disconnect mode
 
 You can disconnet two cart, when you select the first cart, after the second cart in disconnect. The first cart must be that, what is near to the head of the train.
 
+![Before disconnect](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/before_disconnect.png?raw=true)
+![After disconnect](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/after_disconnect.png?raw=true)
+
 ## Revert mode
 
 You can change the tail to head and head to tail, just select one cart in your train and after select any other cart from your train. Your train connection order reverted, but it doesn't change the positions of the carts.
+
+![Before revert](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/before_revert.png?raw=true)
+![After revert](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/after_revert.png?raw=true)
