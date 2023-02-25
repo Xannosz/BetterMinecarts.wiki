@@ -24,8 +24,8 @@ The electric locomotive works with power, it can contains enough power for twent
 
 The steam locomotive works water and coal. (Of course you can use any flamable item) You have three slots for water buckets and four for fuel. On left side it has two tank one for steam and one for water they both have 2000 millibucket space. There is also a temprature gauge, when it is yellow, it reach the 100 C° and start to create steam.
 
-## Keyboard controll
+## Keyboard control
 
-You can controll your train from the keyboard when you sit one of the carts. Y increase the speed, H decrease the speed, V turn on/off the lamp, B for whistle and N can turn on/off the redstone signal. With G you can get the informations to the chat. You can configure them from the Settings/Controls/Key Binds BetterMinecarts section.
+You can control your train from the keyboard when you sit one of the carts. Y increase the speed, H decrease the speed, V turn on/off the lamp, B for whistle and N can turn on/off the redstone signal. With G you can get the informations to the chat. You can configure them from the Settings/Controls/Key Binds BetterMinecarts section.
 
 ![Keyboard](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/key_settings.png?raw=true)
