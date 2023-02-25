@@ -4,7 +4,7 @@
 
 There are three different speed forward and one backward, the first speed forward ![Forward](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/forward_button.png?raw=true) and the backward ![Backward](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/back_button.png?raw=true) speed half of the maximum speed of a normal minecart.
 The second forward speed ![F Forward](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/f_forward_button.png?raw=true) is same of the maximum a normal minecart, the third ![FF Forward](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/ff_forward_button.png?raw=true) is the double of it.
-All engine has a stop state, but the steam engine has an idle state, it stoped the train, but not the engine, so it keep the steam and burning the coal.
+All engine has a stop ![Stop](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/stop_button.png?raw=true) state, but the steam engine has an idle ![Idle](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/idle_button.png?raw=true) state, it stoped the train, but not the engine, so it keep the steam and burning the coal.
 
 ## Functional buttons
 
