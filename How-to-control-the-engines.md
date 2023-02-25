@@ -16,7 +16,7 @@ All engine has a stop ![Stop](https://github.com/Xannosz/BetterMinecarts/blob/ma
 
 ![Electric GUI](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/electric_gui.png?raw=true)
 
-The electric locomotive works with power, it can contain enough power for twenty rails on any speed. It has a powerbar, so you can see how many rail left. You can refill it with a redstone powered power rail. It spawns with empty energy storage.
+The electric locomotive works with power, it can contain enough power for twenty rails on any speed. It has a powerbar, so you can see how many rail left. You can refill it with a redstone powered power rail. It spawns with empty energy storage. Hint: you should spawn it on a power rail.
 
 ## Steam locomotive
 
