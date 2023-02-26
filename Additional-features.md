@@ -35,6 +35,6 @@ You can name your locomotive with an anvil, and you can see the name over the lo
 
 <img src="https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/named_locomotive.png"  width=60%>
 
-### On the fly minecart modifycation
+### On the fly minecart modification
 
 You can modify the minecart type when you click on it with the specific block. For example when you click on a minecart with a chest it became to a chest minecart. 
