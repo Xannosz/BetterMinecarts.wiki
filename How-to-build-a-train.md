@@ -54,4 +54,4 @@ You can change the tail to head and head to tail, just select one cart in your t
 
 ## Toggle mode
 
-You can change the name visibility on the named minecarts. Check (name visibility)[Additional-features#name-your-minecart] section
+You can change the name visibility on the named minecarts. Check [name visibility](Additional-features#name-your-minecart) section
