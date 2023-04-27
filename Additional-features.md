@@ -35,7 +35,7 @@ You can name your locomotive with an anvil, and you can see the name over the lo
 
 <img src="https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/named_locomotive.png"  width=60%>
 
-You can name your other minecarts on anvil, but you can not see the names by default, but you can toggle minecart names visibility with your crowbar, in toggle mode. You can also toggle the locomotive names visibility. 
+You can name your other minecarts on anvil, but you can not see the names by default, but you can toggle minecart names visibility with your crowbar, in toggle mode. You can also toggle the locomotive name's visibility. 
 
 After you use the crowbar on a minecart to toggle the name visibility, you should delete the entity id from the crowbar, before you can use on the same minecart again.
 
