@@ -34,6 +34,8 @@ Dead end
 
 ## Coloring
 
+# Old functionality check the [Colorization](Additional-features#on-the-fly-colorization) section
+
 The basic colors are yellow and brown for the electric locomotives or light gray and gray for the steam locomotives.
 
 You can colorize the basic locomotives. It is not visible on item, but you can read it in the item descriptions.
