@@ -51,3 +51,7 @@ You can change the tail to head and head to tail, just select one cart in your t
 
 <img src="https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/before_revert.png"  width=40%>
 <img src="https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/after_revert.png"  width=40%>
+
+## Toggle mode
+
+You can change the name visibility on the named minecarts. Check (name visibility)[Additional-features#name-your-minecart] section
