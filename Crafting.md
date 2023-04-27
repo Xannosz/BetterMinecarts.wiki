@@ -32,9 +32,7 @@ Dead end
 
 ![Dead end](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/dead_end.png?raw=true)
 
-## Coloring
-
-# Old functionality check the [Colorization](Additional-features#on-the-fly-colorization) section
+## Coloring (Old functionality, check the [Colorization](Additional-features#on-the-fly-colorization) section)
 
 The basic colors are yellow and brown for the electric locomotives or light gray and gray for the steam locomotives.
 
