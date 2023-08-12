@@ -15,3 +15,7 @@
 **locomotiveExplodeAfterFallDamage**: Should Locomotives explode after fall damage? default _true_
 
 You can configure the key control from the [vanilla menu](How-to-control-the-engines#keyboard-control).
+
+### You can add more combusion fuels in the betterminecartsfuel.json file
+
+It contains a list, that you can extend with other fuels. You can setup your fuel color with "fuelColorRed", "fuelColorGreen", "fuelColoBlue" values and the with "fuelColorAlpha" you can set the opacity (0-255). For more details check the examples (coming soon).
