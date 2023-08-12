@@ -18,4 +18,4 @@ You can configure the key control from the [vanilla menu](How-to-control-the-eng
 
 ### You can add more combustion fuels in the betterminecartsfuel.json file
 
-It contains a list, that you can extend with other fuels. You can setup your fuel color with "fuelColorRed", "fuelColorGreen", "fuelColoBlue" values and the with "fuelColorAlpha" you can set the opacity (0-255). For more details check the examples (coming soon).
+It contains a list, that you can extend with other fuels. You can set up your fuel color with "fuelColorRed", "fuelColorGreen", "fuelColoBlue" values and the with "fuelColorAlpha" you can set the opacity (0-255). For more details check the examples (coming soon).
