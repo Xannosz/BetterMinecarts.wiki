@@ -22,7 +22,13 @@ The electric locomotive works with power, it can contain enough power for twenty
 
 ![Steam GUI](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/steam_gui.png?raw=true)
 
-The steam locomotive works water and coal. (Of course you can use any flammable item) You have three slots for water buckets and four for fuel. On left side it has two tank one for steam and one for water they both have 2000 milli-bucket space. There is also a temperature gauge, when it is yellow, it reaches the 100 C° and start to create steam.
+The steam locomotive works with water and coal. (Of course you can use any flammable item) You have three slots for water buckets and four for fuel. On left side it has two tank one for steam and one for water, they both have 2000 milli-bucket space. There is also a temperature gauge, when it is yellow, it reaches the 100 C° and start to create steam.
+
+## Diesel locomotive
+
+![Diesel GUI](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/diesel_gui.png?raw=true)
+
+The diesel locomotive works with bio diesel fuel. You have three slots for fuel and one for the leftover item. On left side it has one tank, it has 2000 milli-bucket space. There is also a fuel gauge in side the engine figure, it shows the fuel level inside the pistons. You can use any combusion fuel, check the [configurations](Configuration#you-can-add-more-combusion-fuels-in-the-betterminecartsfueljson-file).
 
 ## Keyboard control
 
