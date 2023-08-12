@@ -28,7 +28,7 @@ The steam locomotive works with water and coal. (Of course you can use any flamm
 
 ![Diesel GUI](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/diesel_gui.png?raw=true)
 
-The diesel locomotive works with bio diesel fuel. You have three slots for fuel and one for the leftover item. On left side it has one tank, it has 2000 milli-bucket space. There is also a fuel gauge in side the engine figure, it shows the fuel level inside the pistons. You can use any combusion fuel, check the [configurations](Configuration#you-can-add-more-combusion-fuels-in-the-betterminecartsfueljson-file).
+The diesel locomotive works with bio diesel fuel. You have three slots for fuel and one for the leftover item. On left side it has one tank, it has 2000 milli-bucket space. There is also a fuel gauge in side the engine figure, it shows the fuel level inside the pistons. You can use any combustion fuel, check the [configurations](Configuration#you-can-add-more-combusion-fuels-in-the-betterminecartsfueljson-file).
 
 ## Keyboard control
 
