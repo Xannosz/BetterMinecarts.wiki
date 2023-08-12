@@ -4,6 +4,10 @@ Crowbar
 
 ![Crowbar](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/crowbar.png?raw=true)
 
+Bio diesel fuel
+
+![Bio diesel fuel](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/bio_diesel_fuel.png?raw=true)
+
 ## Minecarts
 
 Crafting minecart
@@ -17,6 +21,10 @@ Electric locomotive
 Steam locomotive
 
 ![Steam locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/steam_locomotive.png?raw=true)
+
+Diesel locomotive
+
+![Diesel locomotive](https://github.com/Xannosz/BetterMinecarts/blob/main/wikiPictures/diesel_locomotive.png?raw=true)
 
 ## Rails
 
