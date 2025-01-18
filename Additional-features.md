@@ -50,3 +50,8 @@ You can place locomotives from a dispenser to the rail.
 ### On the fly colorization 
 
 You can modify the locomotive colors when you click on it with a dye. If you want to change the secondary color of the locomotive you should hold the Shift and click on it with a dye. 
+
+You can modify any minecart color when you click on it with a dye and hold the Shift key.
+
+### Crowbar as a weapon
+You can use the crowbar as a weapon it's a bit weaker than the iron sword.
