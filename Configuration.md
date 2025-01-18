@@ -13,6 +13,7 @@
 **whistleUseSteamOnSteamLocomotive**: Should steam whistle use steam? default: _true_
 
 **locomotiveExplodeAfterFallDamage**: Should Locomotives explode after fall damage? default _true_
+**passengerTurnWhenMinecartTurn**: Should passenger turn when minecart turn? default _false_
 
 You can configure the key control from the [vanilla menu](How-to-control-the-engines#keyboard-control).
 
